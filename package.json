@@ -1,0 +1,52 @@
+{
+  "name": "youtube-recap",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "recap": "node scripts/run-py.mjs recap all && node scripts/validate-data.mjs",
+    "ingest": "node scripts/run-py.mjs recap ingest",
+    "enrich": "node scripts/run-py.mjs recap enrich",
+    "export": "node scripts/run-py.mjs recap export",
+    "ai-insights": "node scripts/run-py.mjs recap ai-insights",
+    "validate-data": "node scripts/validate-data.mjs",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "test:py": "node scripts/run-py.mjs pytest",
+    "typecheck": "tsc -b",
+    "lint": "eslint .",
+    "check-secrets": "node scripts/check-secrets.mjs",
+    "verify": "pnpm test:py && node scripts/validate-data.mjs && pnpm typecheck && pnpm test && pnpm build && pnpm check-secrets"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "html-to-image": "^1.11.13",
+    "lucide-react": "^0.511.0",
+    "minisearch": "^7.1.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "recharts": "^2.15.3",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.26.0",
+    "@tailwindcss/vite": "^4.1.6",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "^22.15.17",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "eslint": "^9.26.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "jsdom": "^26.1.0",
+    "tailwindcss": "^4.1.6",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.33.0",
+    "vite": "^7.3.8",
+    "vitest": "^3.1.3"
+  }
+}

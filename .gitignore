@@ -1,0 +1,31 @@
+# Secrets & personal data (NEVER commit)
+.env
+.env.*
+!.env.example
+YouTube и YouTube Music/
+/data/
+/pipeline/build/
+/public/data/
+*.db
+*.db-shm
+*.db-wal
+*.pdf
+*_plan.md
+tz_config.local.json
+pipeline/tests/golden_oracle.local.json
+
+# Dependencies & build artifacts
+node_modules/
+dist/
+.vite/
+.venv/
+pipeline/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+pytest-of-*/
+.ruff_cache/
+*.tsbuildinfo
+coverage/
+.DS_Store
+Thumbs.db
